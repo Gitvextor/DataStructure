@@ -1,0 +1,4 @@
+﻿scale,num_vehicles,battery_capacity,vehicle_capacity,duration_min,duration_hour,num_stations,station_slots,configured_num_tasks
+small,5,80.0,260.0,360,6.0,5,2,24
+medium,10,80.0,260.0,720,12.0,8,8,45
+large,16,80.0,260.0,1440,24.0,12,8,72

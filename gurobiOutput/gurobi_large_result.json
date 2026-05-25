@@ -1,0 +1,2031 @@
+{
+  "method": "GUROBI",
+  "scale": "large",
+  "map_path": "lastMap\\map_large_fixed.json",
+  "runtime": 15.275725841522217,
+  "solve_status": "OPTIMAL",
+  "objective_value": 759553.0137103512,
+  "completion_rate": 90.27777777777779,
+  "completed_tasks": 65,
+  "failed_tasks": 7,
+  "total_distance": 1651.114601098436,
+  "total_cost": 1651.114601098436,
+  "delay_cost": 0.0,
+  "charging_cost": 0.0,
+  "vehicle_routes": {
+    "0": [
+      0,
+      45,
+      0,
+      48,
+      16,
+      43,
+      29,
+      33,
+      10,
+      2,
+      17,
+      22,
+      46,
+      0,
+      27,
+      0
+    ],
+    "1": [
+      0,
+      52,
+      5,
+      42,
+      12,
+      49,
+      0,
+      41,
+      0,
+      43,
+      18,
+      20,
+      44,
+      0
+    ],
+    "2": [
+      0,
+      43,
+      18,
+      44,
+      0,
+      52,
+      26,
+      13,
+      50,
+      0
+    ],
+    "3": [
+      0,
+      48,
+      4,
+      45,
+      0
+    ],
+    "4": [
+      0,
+      50,
+      1,
+      37,
+      42,
+      5,
+      40,
+      25,
+      28,
+      31,
+      6,
+      27,
+      0,
+      46,
+      23,
+      35,
+      51,
+      0
+    ],
+    "5": [
+      0,
+      27,
+      38,
+      21,
+      3,
+      22,
+      23,
+      46,
+      0,
+      52,
+      5,
+      42,
+      0,
+      16,
+      0
+    ],
+    "6": [
+      0,
+      42,
+      12,
+      49,
+      0,
+      16,
+      0
+    ],
+    "7": [
+      0,
+      41,
+      12,
+      42,
+      0
+    ],
+    "8": [
+      0,
+      44,
+      30,
+      18,
+      43,
+      16,
+      0,
+      41,
+      34,
+      12,
+      49,
+      0,
+      50,
+      13,
+      11,
+      47,
+      0
+    ],
+    "9": [
+      0,
+      52,
+      5,
+      42,
+      0,
+      51,
+      35,
+      33,
+      46,
+      0
+    ],
+    "10": [
+      0,
+      27,
+      38,
+      21,
+      31,
+      28,
+      25,
+      9,
+      5,
+      42,
+      0
+    ],
+    "11": [
+      0,
+      51,
+      29,
+      33,
+      46,
+      0,
+      44,
+      19,
+      29,
+      51,
+      0,
+      52,
+      0
+    ],
+    "12": [
+      0,
+      44,
+      30,
+      18,
+      45,
+      0,
+      42,
+      5,
+      40,
+      37,
+      1,
+      50,
+      0,
+      51,
+      29,
+      7,
+      19,
+      44,
+      20,
+      18,
+      45,
+      0
+    ],
+    "13": [
+      0,
+      45,
+      0,
+      43,
+      16,
+      0,
+      51,
+      0
+    ],
+    "14": [
+      0,
+      51,
+      35,
+      46,
+      0,
+      45,
+      32,
+      48,
+      0
+    ],
+    "15": [
+      0,
+      51,
+      0,
+      45,
+      18,
+      20,
+      44,
+      0
+    ]
+  },
+  "vehicle_task_assignment": {
+    "1": [],
+    "2": [
+      {
+        "vehicle": 2,
+        "trip": 13,
+        "weight": 35.89169179035049
+      }
+    ],
+    "3": [],
+    "4": [],
+    "5": [
+      {
+        "vehicle": 11,
+        "trip": 57,
+        "weight": 146.43820177226198
+      }
+    ],
+    "6": [
+      {
+        "vehicle": 5,
+        "trip": 28,
+        "weight": 179.0390733556071
+      }
+    ],
+    "7": [
+      {
+        "vehicle": 11,
+        "trip": 58,
+        "weight": 150.86235510882813
+      }
+    ],
+    "8": [
+      {
+        "vehicle": 14,
+        "trip": 74,
+        "weight": 42.14386009687252
+      }
+    ],
+    "9": [
+      {
+        "vehicle": 7,
+        "trip": 39,
+        "weight": 187.90153732582368
+      }
+    ],
+    "10": [
+      {
+        "vehicle": 1,
+        "trip": 7,
+        "weight": 132.6550223902786
+      }
+    ],
+    "11": [
+      {
+        "vehicle": 10,
+        "trip": 52,
+        "weight": 24.847845524998935
+      }
+    ],
+    "12": [
+      {
+        "vehicle": 0,
+        "trip": 1,
+        "weight": 54.80132334458128
+      }
+    ],
+    "13": [
+      {
+        "vehicle": 4,
+        "trip": 20,
+        "weight": 53.21628017241043
+      }
+    ],
+    "14": [
+      {
+        "vehicle": 0,
+        "trip": 3,
+        "weight": 110.27923461617257
+      }
+    ],
+    "15": [
+      {
+        "vehicle": 13,
+        "trip": 68,
+        "weight": 178.1560098493428
+      }
+    ],
+    "16": [
+      {
+        "vehicle": 9,
+        "trip": 47,
+        "weight": 176.32327398270502
+      }
+    ],
+    "17": [
+      {
+        "vehicle": 12,
+        "trip": 61,
+        "weight": 81.2414727484619
+      }
+    ],
+    "18": [
+      {
+        "vehicle": 13,
+        "trip": 67,
+        "weight": 163.7563138047888
+      }
+    ],
+    "19": [
+      {
+        "vehicle": 9,
+        "trip": 45,
+        "weight": 111.57048857202025
+      }
+    ],
+    "20": [
+      {
+        "vehicle": 2,
+        "trip": 13,
+        "weight": 136.8795761155963
+      }
+    ],
+    "21": [
+      {
+        "vehicle": 6,
+        "trip": 30,
+        "weight": 195.22401731570466
+      }
+    ],
+    "22": [
+      {
+        "vehicle": 8,
+        "trip": 44,
+        "weight": 77.15559439370304
+      }
+    ],
+    "23": [
+      {
+        "vehicle": 11,
+        "trip": 55,
+        "weight": 51.55713281442486
+      }
+    ],
+    "24": [],
+    "25": [
+      {
+        "vehicle": 15,
+        "trip": 77,
+        "weight": 118.67436349049373
+      }
+    ],
+    "26": [
+      {
+        "vehicle": 12,
+        "trip": 61,
+        "weight": 156.5794354956166
+      }
+    ],
+    "27": [
+      {
+        "vehicle": 1,
+        "trip": 8,
+        "weight": 22.007796664378464
+      }
+    ],
+    "28": [
+      {
+        "vehicle": 12,
+        "trip": 64,
+        "weight": 86.90289141565171
+      }
+    ],
+    "29": [
+      {
+        "vehicle": 1,
+        "trip": 5,
+        "weight": 156.69310875582508
+      }
+    ],
+    "30": [
+      {
+        "vehicle": 9,
+        "trip": 47,
+        "weight": 81.41646516325311
+      }
+    ],
+    "31": [
+      {
+        "vehicle": 5,
+        "trip": 27,
+        "weight": 162.66602237807635
+      }
+    ],
+    "32": [
+      {
+        "vehicle": 7,
+        "trip": 39,
+        "weight": 68.60836094172754
+      }
+    ],
+    "33": [
+      {
+        "vehicle": 10,
+        "trip": 52,
+        "weight": 163.1404887448488
+      }
+    ],
+    "34": [
+      {
+        "vehicle": 1,
+        "trip": 7,
+        "weight": 84.49835355578847
+      }
+    ],
+    "35": [
+      {
+        "vehicle": 5,
+        "trip": 25,
+        "weight": 135.57926762843962
+      }
+    ],
+    "36": [
+      {
+        "vehicle": 10,
+        "trip": 52,
+        "weight": 68.49099947345226
+      }
+    ],
+    "37": [],
+    "38": [],
+    "39": [
+      {
+        "vehicle": 4,
+        "trip": 20,
+        "weight": 151.46718481475799
+      }
+    ],
+    "40": [
+      {
+        "vehicle": 11,
+        "trip": 55,
+        "weight": 155.6398681663292
+      }
+    ],
+    "41": [
+      {
+        "vehicle": 4,
+        "trip": 20,
+        "weight": 51.23817103755481
+      }
+    ],
+    "42": [
+      {
+        "vehicle": 8,
+        "trip": 40,
+        "weight": 88.75368602057455
+      }
+    ],
+    "43": [
+      {
+        "vehicle": 0,
+        "trip": 1,
+        "weight": 151.525803061774
+      }
+    ],
+    "44": [
+      {
+        "vehicle": 5,
+        "trip": 25,
+        "weight": 124.18212930597025
+      }
+    ],
+    "45": [
+      {
+        "vehicle": 2,
+        "trip": 10,
+        "weight": 25.49703476499534
+      }
+    ],
+    "46": [
+      {
+        "vehicle": 1,
+        "trip": 5,
+        "weight": 57.71168205971096
+      }
+    ],
+    "47": [
+      {
+        "vehicle": 4,
+        "trip": 21,
+        "weight": 141.10106192479066
+      }
+    ],
+    "48": [
+      {
+        "vehicle": 4,
+        "trip": 21,
+        "weight": 104.40777223153702
+      }
+    ],
+    "49": [
+      {
+        "vehicle": 3,
+        "trip": 16,
+        "weight": 146.37065607326298
+      }
+    ],
+    "50": [],
+    "51": [
+      {
+        "vehicle": 13,
+        "trip": 69,
+        "weight": 116.31907880395309
+      }
+    ],
+    "52": [
+      {
+        "vehicle": 14,
+        "trip": 74,
+        "weight": 104.98151585676804
+      }
+    ],
+    "53": [
+      {
+        "vehicle": 13,
+        "trip": 68,
+        "weight": 79.322396449921
+      }
+    ],
+    "54": [
+      {
+        "vehicle": 15,
+        "trip": 78,
+        "weight": 100.24333843820527
+      }
+    ],
+    "55": [
+      {
+        "vehicle": 12,
+        "trip": 63,
+        "weight": 195.8798482048288
+      }
+    ],
+    "56": [
+      {
+        "vehicle": 0,
+        "trip": 0,
+        "weight": 184.98439866995508
+      }
+    ],
+    "57": [
+      {
+        "vehicle": 8,
+        "trip": 44,
+        "weight": 145.19451588725684
+      }
+    ],
+    "58": [
+      {
+        "vehicle": 15,
+        "trip": 78,
+        "weight": 150.89189662702577
+      }
+    ],
+    "59": [
+      {
+        "vehicle": 11,
+        "trip": 58,
+        "weight": 96.14859081573292
+      }
+    ],
+    "60": [
+      {
+        "vehicle": 12,
+        "trip": 64,
+        "weight": 160.90294811824194
+      }
+    ],
+    "61": [
+      {
+        "vehicle": 1,
+        "trip": 8,
+        "weight": 150.69571949256675
+      }
+    ],
+    "62": [
+      {
+        "vehicle": 6,
+        "trip": 33,
+        "weight": 189.46602853699545
+      }
+    ],
+    "63": [
+      {
+        "vehicle": 9,
+        "trip": 45,
+        "weight": 146.19400582050105
+      }
+    ],
+    "64": [
+      {
+        "vehicle": 14,
+        "trip": 71,
+        "weight": 153.5620505809836
+      }
+    ],
+    "65": [
+      {
+        "vehicle": 13,
+        "trip": 69,
+        "weight": 143.17105811135866
+      }
+    ],
+    "66": [
+      {
+        "vehicle": 0,
+        "trip": 3,
+        "weight": 20.10701481128798
+      }
+    ],
+    "67": [
+      {
+        "vehicle": 2,
+        "trip": 10,
+        "weight": 167.80557444707188
+      }
+    ],
+    "68": [
+      {
+        "vehicle": 6,
+        "trip": 30,
+        "weight": 61.349385944816866
+      }
+    ],
+    "69": [
+      {
+        "vehicle": 8,
+        "trip": 42,
+        "weight": 196.78256846194293
+      }
+    ],
+    "70": [
+      {
+        "vehicle": 8,
+        "trip": 40,
+        "weight": 166.06054110939755
+      }
+    ],
+    "71": [
+      {
+        "vehicle": 8,
+        "trip": 42,
+        "weight": 42.64961537960383
+      }
+    ],
+    "72": [
+      {
+        "vehicle": 0,
+        "trip": 1,
+        "weight": 52.65274220897616
+      }
+    ]
+  },
+  "task_results": [
+    {
+      "task_id": 1,
+      "status": "FAILED",
+      "weight": 121.91582747112098,
+      "generation_time": 0.0,
+      "deadline": 21.256787311614417,
+      "assigned_vehicles": [],
+      "location_coords": [
+        57.00064031637865,
+        7.630498489370429
+      ]
+    },
+    {
+      "task_id": 2,
+      "status": "COMPLETED",
+      "weight": 35.89169179035049,
+      "generation_time": 0.0,
+      "deadline": 22.193239135928007,
+      "assigned_vehicles": [
+        2
+      ],
+      "location_coords": [
+        1.1292430355807705,
+        30.75771631811093
+      ]
+    },
+    {
+      "task_id": 3,
+      "status": "FAILED",
+      "weight": 108.71924960749998,
+      "generation_time": 0.0,
+      "deadline": 23.773583014801762,
+      "assigned_vehicles": [],
+      "location_coords": [
+        57.142113671829215,
+        7.3828979235198195
+      ]
+    },
+    {
+      "task_id": 4,
+      "status": "FAILED",
+      "weight": 284.195506435387,
+      "generation_time": 0.0,
+      "deadline": 12.671682414603112,
+      "assigned_vehicles": [],
+      "location_coords": [
+        56.982931339935796,
+        45.831210458090865
+      ]
+    },
+    {
+      "task_id": 5,
+      "status": "COMPLETED",
+      "weight": 146.43820177226198,
+      "generation_time": 0.0,
+      "deadline": 19.638299136996675,
+      "assigned_vehicles": [
+        11
+      ],
+      "location_coords": [
+        62.742149875169,
+        39.86205726852376
+      ]
+    },
+    {
+      "task_id": 6,
+      "status": "COMPLETED",
+      "weight": 179.0390733556071,
+      "generation_time": 0.0,
+      "deadline": 23.49858290310598,
+      "assigned_vehicles": [
+        5
+      ],
+      "location_coords": [
+        40.80861549501335,
+        41.502098347665374
+      ]
+    },
+    {
+      "task_id": 7,
+      "status": "COMPLETED",
+      "weight": 150.86235510882813,
+      "generation_time": 0.0,
+      "deadline": 23.623819453567776,
+      "assigned_vehicles": [
+        11
+      ],
+      "location_coords": [
+        2.8624662413869792,
+        22.075025260479286
+      ]
+    },
+    {
+      "task_id": 8,
+      "status": "COMPLETED",
+      "weight": 42.14386009687252,
+      "generation_time": 0.0,
+      "deadline": 22.48417594034208,
+      "assigned_vehicles": [
+        14
+      ],
+      "location_coords": [
+        21.676244731855128,
+        66.55281405456705
+      ]
+    },
+    {
+      "task_id": 9,
+      "status": "COMPLETED",
+      "weight": 187.90153732582368,
+      "generation_time": 0.0,
+      "deadline": 23.14467239658674,
+      "assigned_vehicles": [
+        7
+      ],
+      "location_coords": [
+        16.0354696895326,
+        27.956073158984466
+      ]
+    },
+    {
+      "task_id": 10,
+      "status": "COMPLETED",
+      "weight": 132.6550223902786,
+      "generation_time": 0.0,
+      "deadline": 19.06191604512148,
+      "assigned_vehicles": [
+        1
+      ],
+      "location_coords": [
+        28.30695988925471,
+        37.32852345437737
+      ]
+    },
+    {
+      "task_id": 11,
+      "status": "COMPLETED",
+      "weight": 24.847845524998935,
+      "generation_time": 0.0,
+      "deadline": 23.090771505980925,
+      "assigned_vehicles": [
+        10
+      ],
+      "location_coords": [
+        39.84870991434708,
+        1.6034445668422024
+      ]
+    },
+    {
+      "task_id": 12,
+      "status": "COMPLETED",
+      "weight": 54.80132334458128,
+      "generation_time": 0.0,
+      "deadline": 19.727810024390568,
+      "assigned_vehicles": [
+        0
+      ],
+      "location_coords": [
+        47.595287084232424,
+        25.923922146653094
+      ]
+    },
+    {
+      "task_id": 13,
+      "status": "COMPLETED",
+      "weight": 53.21628017241043,
+      "generation_time": 0.0,
+      "deadline": 17.40694989280551,
+      "assigned_vehicles": [
+        4
+      ],
+      "location_coords": [
+        8.883878365808641,
+        4.668288191935819
+      ]
+    },
+    {
+      "task_id": 14,
+      "status": "COMPLETED",
+      "weight": 110.27923461617257,
+      "generation_time": 0.0,
+      "deadline": 21.88813845571611,
+      "assigned_vehicles": [
+        0
+      ],
+      "location_coords": [
+        32.88939848245598,
+        23.006628921491412
+      ]
+    },
+    {
+      "task_id": 15,
+      "status": "COMPLETED",
+      "weight": 178.1560098493428,
+      "generation_time": 0.0,
+      "deadline": 16.39325025163096,
+      "assigned_vehicles": [
+        13
+      ],
+      "location_coords": [
+        50.16020537601724,
+        43.54599007715407
+      ]
+    },
+    {
+      "task_id": 16,
+      "status": "COMPLETED",
+      "weight": 176.32327398270502,
+      "generation_time": 0.0,
+      "deadline": 16.894318778059226,
+      "assigned_vehicles": [
+        9
+      ],
+      "location_coords": [
+        58.775463801194334,
+        32.3497032684573
+      ]
+    },
+    {
+      "task_id": 17,
+      "status": "COMPLETED",
+      "weight": 81.2414727484619,
+      "generation_time": 0.0,
+      "deadline": 15.853289298558728,
+      "assigned_vehicles": [
+        12
+      ],
+      "location_coords": [
+        57.14577323180693,
+        45.60850326356267
+      ]
+    },
+    {
+      "task_id": 18,
+      "status": "COMPLETED",
+      "weight": 163.7563138047888,
+      "generation_time": 0.0,
+      "deadline": 18.898685607654365,
+      "assigned_vehicles": [
+        13
+      ],
+      "location_coords": [
+        35.97275732281674,
+        57.11124707816482
+      ]
+    },
+    {
+      "task_id": 19,
+      "status": "COMPLETED",
+      "weight": 111.57048857202025,
+      "generation_time": 0.0,
+      "deadline": 18.881699459847997,
+      "assigned_vehicles": [
+        9
+      ],
+      "location_coords": [
+        2.5688466430281127,
+        21.955464627963377
+      ]
+    },
+    {
+      "task_id": 20,
+      "status": "COMPLETED",
+      "weight": 136.8795761155963,
+      "generation_time": 0.0,
+      "deadline": 23.33507119777995,
+      "assigned_vehicles": [
+        2
+      ],
+      "location_coords": [
+        1.2792795568668138,
+        30.897341781705908
+      ]
+    },
+    {
+      "task_id": 21,
+      "status": "COMPLETED",
+      "weight": 195.22401731570466,
+      "generation_time": 0.0,
+      "deadline": 21.75113391284022,
+      "assigned_vehicles": [
+        6
+      ],
+      "location_coords": [
+        15.822263319139868,
+        27.772603071711536
+      ]
+    },
+    {
+      "task_id": 22,
+      "status": "COMPLETED",
+      "weight": 77.15559439370304,
+      "generation_time": 0.0,
+      "deadline": 20.30036324373869,
+      "assigned_vehicles": [
+        8
+      ],
+      "location_coords": [
+        0.8441115504794066,
+        43.95892534922076
+      ]
+    },
+    {
+      "task_id": 23,
+      "status": "COMPLETED",
+      "weight": 51.55713281442486,
+      "generation_time": 0.0,
+      "deadline": 23.98711131850458,
+      "assigned_vehicles": [
+        11
+      ],
+      "location_coords": [
+        50.1316256227436,
+        32.84844087035993
+      ]
+    },
+    {
+      "task_id": 24,
+      "status": "FAILED",
+      "weight": 32.750472006366465,
+      "generation_time": 0.0,
+      "deadline": 11.777243237166454,
+      "assigned_vehicles": [],
+      "location_coords": [
+        52.35228035023158,
+        23.586143911051124
+      ]
+    },
+    {
+      "task_id": 25,
+      "status": "COMPLETED",
+      "weight": 118.67436349049373,
+      "generation_time": 0.0,
+      "deadline": 22.32281570819478,
+      "assigned_vehicles": [
+        15
+      ],
+      "location_coords": [
+        54.25000105768789,
+        41.139516090746156
+      ]
+    },
+    {
+      "task_id": 26,
+      "status": "COMPLETED",
+      "weight": 156.5794354956166,
+      "generation_time": 0.0,
+      "deadline": 22.93065334006193,
+      "assigned_vehicles": [
+        12
+      ],
+      "location_coords": [
+        62.053919529252155,
+        54.400969594875434
+      ]
+    },
+    {
+      "task_id": 27,
+      "status": "COMPLETED",
+      "weight": 22.007796664378464,
+      "generation_time": 0.0,
+      "deadline": 23.8174731781731,
+      "assigned_vehicles": [
+        1
+      ],
+      "location_coords": [
+        50.030303058695374,
+        43.841342215014386
+      ]
+    },
+    {
+      "task_id": 28,
+      "status": "COMPLETED",
+      "weight": 86.90289141565171,
+      "generation_time": 0.0,
+      "deadline": 20.300376306816087,
+      "assigned_vehicles": [
+        12
+      ],
+      "location_coords": [
+        64.45688840798394,
+        38.843537704702776
+      ]
+    },
+    {
+      "task_id": 29,
+      "status": "COMPLETED",
+      "weight": 156.69310875582508,
+      "generation_time": 0.0,
+      "deadline": 19.69878273009516,
+      "assigned_vehicles": [
+        1
+      ],
+      "location_coords": [
+        13.754803206126848,
+        21.169026755868963
+      ]
+    },
+    {
+      "task_id": 30,
+      "status": "COMPLETED",
+      "weight": 81.41646516325311,
+      "generation_time": 0.0,
+      "deadline": 19.655852508382086,
+      "assigned_vehicles": [
+        9
+      ],
+      "location_coords": [
+        58.74299745547901,
+        32.09205936059888
+      ]
+    },
+    {
+      "task_id": 31,
+      "status": "COMPLETED",
+      "weight": 162.66602237807635,
+      "generation_time": 0.0,
+      "deadline": 18.605769337351944,
+      "assigned_vehicles": [
+        5
+      ],
+      "location_coords": [
+        14.062482720853723,
+        21.0350369097514
+      ]
+    },
+    {
+      "task_id": 32,
+      "status": "COMPLETED",
+      "weight": 68.60836094172754,
+      "generation_time": 0.0,
+      "deadline": 21.260166311607726,
+      "assigned_vehicles": [
+        7
+      ],
+      "location_coords": [
+        28.02033230745002,
+        36.99461519127135
+      ]
+    },
+    {
+      "task_id": 33,
+      "status": "COMPLETED",
+      "weight": 163.1404887448488,
+      "generation_time": 0.0,
+      "deadline": 21.943730153263573,
+      "assigned_vehicles": [
+        10
+      ],
+      "location_coords": [
+        15.17060648903084,
+        4.406332304443777
+      ]
+    },
+    {
+      "task_id": 34,
+      "status": "COMPLETED",
+      "weight": 84.49835355578847,
+      "generation_time": 0.0,
+      "deadline": 22.840336090682555,
+      "assigned_vehicles": [
+        1
+      ],
+      "location_coords": [
+        28.273931560544373,
+        37.13281577628877
+      ]
+    },
+    {
+      "task_id": 35,
+      "status": "COMPLETED",
+      "weight": 135.57926762843962,
+      "generation_time": 0.0,
+      "deadline": 23.65347415948836,
+      "assigned_vehicles": [
+        5
+      ],
+      "location_coords": [
+        53.8734647433007,
+        33.05959189927203
+      ]
+    },
+    {
+      "task_id": 36,
+      "status": "COMPLETED",
+      "weight": 68.49099947345226,
+      "generation_time": 0.0,
+      "deadline": 20.073461365406175,
+      "assigned_vehicles": [
+        10
+      ],
+      "location_coords": [
+        9.098080152310327,
+        4.299329431071946
+      ]
+    },
+    {
+      "task_id": 37,
+      "status": "FAILED",
+      "weight": 318.84157352042894,
+      "generation_time": 0.0,
+      "deadline": 23.239134347800395,
+      "assigned_vehicles": [],
+      "location_coords": [
+        17.429089642884556,
+        18.69141922930189
+      ]
+    },
+    {
+      "task_id": 38,
+      "status": "FAILED",
+      "weight": 297.92830331031905,
+      "generation_time": 0.0,
+      "deadline": 20.44814933963408,
+      "assigned_vehicles": [],
+      "location_coords": [
+        58.73007212395284,
+        32.25348753126244
+      ]
+    },
+    {
+      "task_id": 39,
+      "status": "COMPLETED",
+      "weight": 151.46718481475799,
+      "generation_time": 0.0,
+      "deadline": 19.658933595791595,
+      "assigned_vehicles": [
+        4
+      ],
+      "location_coords": [
+        14.988163332939784,
+        4.205845045673069
+      ]
+    },
+    {
+      "task_id": 40,
+      "status": "COMPLETED",
+      "weight": 155.6398681663292,
+      "generation_time": 0.0,
+      "deadline": 15.719041585885087,
+      "assigned_vehicles": [
+        11
+      ],
+      "location_coords": [
+        58.84559550508356,
+        32.082261058837666
+      ]
+    },
+    {
+      "task_id": 41,
+      "status": "COMPLETED",
+      "weight": 51.23817103755481,
+      "generation_time": 0.0,
+      "deadline": 23.859167233390068,
+      "assigned_vehicles": [
+        4
+      ],
+      "location_coords": [
+        27.71437208050749,
+        4.7545460908093355
+      ]
+    },
+    {
+      "task_id": 42,
+      "status": "COMPLETED",
+      "weight": 88.75368602057455,
+      "generation_time": 0.0,
+      "deadline": 17.315612964127993,
+      "assigned_vehicles": [
+        8
+      ],
+      "location_coords": [
+        50.361067961912944,
+        43.55981143599698
+      ]
+    },
+    {
+      "task_id": 43,
+      "status": "COMPLETED",
+      "weight": 151.525803061774,
+      "generation_time": 0.0,
+      "deadline": 22.595349096948297,
+      "assigned_vehicles": [
+        0
+      ],
+      "location_coords": [
+        66.16759763352073,
+        14.785083929984735
+      ]
+    },
+    {
+      "task_id": 44,
+      "status": "COMPLETED",
+      "weight": 124.18212930597025,
+      "generation_time": 0.0,
+      "deadline": 21.23223721493295,
+      "assigned_vehicles": [
+        5
+      ],
+      "location_coords": [
+        57.03622961334476,
+        7.511066793501355
+      ]
+    },
+    {
+      "task_id": 45,
+      "status": "COMPLETED",
+      "weight": 25.49703476499534,
+      "generation_time": 0.0,
+      "deadline": 18.730074981603018,
+      "assigned_vehicles": [
+        2
+      ],
+      "location_coords": [
+        50.274186703647786,
+        43.636081722087226
+      ]
+    },
+    {
+      "task_id": 46,
+      "status": "COMPLETED",
+      "weight": 57.71168205971096,
+      "generation_time": 0.0,
+      "deadline": 14.023774820010972,
+      "assigned_vehicles": [
+        1
+      ],
+      "location_coords": [
+        23.70076028266263,
+        32.43100702407247
+      ]
+    },
+    {
+      "task_id": 47,
+      "status": "COMPLETED",
+      "weight": 141.10106192479066,
+      "generation_time": 0.0,
+      "deadline": 23.532382233640437,
+      "assigned_vehicles": [
+        4
+      ],
+      "location_coords": [
+        53.98670292735004,
+        32.959096764095406
+      ]
+    },
+    {
+      "task_id": 48,
+      "status": "COMPLETED",
+      "weight": 104.40777223153702,
+      "generation_time": 0.0,
+      "deadline": 20.761221166041487,
+      "assigned_vehicles": [
+        4
+      ],
+      "location_coords": [
+        54.04865672038877,
+        32.71545847348212
+      ]
+    },
+    {
+      "task_id": 49,
+      "status": "COMPLETED",
+      "weight": 146.37065607326298,
+      "generation_time": 0.0,
+      "deadline": 15.06674975781461,
+      "assigned_vehicles": [
+        3
+      ],
+      "location_coords": [
+        30.468876956428712,
+        58.66850825305909
+      ]
+    },
+    {
+      "task_id": 50,
+      "status": "FAILED",
+      "weight": 79.89168304300705,
+      "generation_time": 0.0,
+      "deadline": 23.21262000193061,
+      "assigned_vehicles": [],
+      "location_coords": [
+        24.142452869434223,
+        14.85564303618672
+      ]
+    },
+    {
+      "task_id": 51,
+      "status": "COMPLETED",
+      "weight": 116.31907880395309,
+      "generation_time": 0.0,
+      "deadline": 23.44463974901621,
+      "assigned_vehicles": [
+        13
+      ],
+      "location_coords": [
+        54.46761952915294,
+        41.094455833572454
+      ]
+    },
+    {
+      "task_id": 52,
+      "status": "COMPLETED",
+      "weight": 104.98151585676804,
+      "generation_time": 0.0,
+      "deadline": 23.15647358048721,
+      "assigned_vehicles": [
+        14
+      ],
+      "location_coords": [
+        21.69316820092083,
+        66.36550411513323
+      ]
+    },
+    {
+      "task_id": 53,
+      "status": "COMPLETED",
+      "weight": 79.322396449921,
+      "generation_time": 0.0,
+      "deadline": 23.38420266014633,
+      "assigned_vehicles": [
+        13
+      ],
+      "location_coords": [
+        50.0390604024959,
+        43.77930636325512
+      ]
+    },
+    {
+      "task_id": 54,
+      "status": "COMPLETED",
+      "weight": 100.24333843820527,
+      "generation_time": 0.0,
+      "deadline": 22.39630964276575,
+      "assigned_vehicles": [
+        15
+      ],
+      "location_coords": [
+        49.862337456821194,
+        55.9519217083075
+      ]
+    },
+    {
+      "task_id": 55,
+      "status": "COMPLETED",
+      "weight": 195.8798482048288,
+      "generation_time": 0.0,
+      "deadline": 7.722876559320771,
+      "assigned_vehicles": [
+        12
+      ],
+      "location_coords": [
+        13.21210589180986,
+        16.089336547331417
+      ]
+    },
+    {
+      "task_id": 56,
+      "status": "COMPLETED",
+      "weight": 184.98439866995508,
+      "generation_time": 0.0,
+      "deadline": 23.147016636593733,
+      "assigned_vehicles": [
+        0
+      ],
+      "location_coords": [
+        35.65316819829788,
+        57.251761356503785
+      ]
+    },
+    {
+      "task_id": 57,
+      "status": "COMPLETED",
+      "weight": 145.19451588725684,
+      "generation_time": 0.0,
+      "deadline": 23.75942960688985,
+      "assigned_vehicles": [
+        8
+      ],
+      "location_coords": [
+        0.722983756136522,
+        59.22642788723064
+      ]
+    },
+    {
+      "task_id": 58,
+      "status": "COMPLETED",
+      "weight": 150.89189662702577,
+      "generation_time": 0.0,
+      "deadline": 22.893778412566725,
+      "assigned_vehicles": [
+        15
+      ],
+      "location_coords": [
+        66.30882440269471,
+        57.740517074140854
+      ]
+    },
+    {
+      "task_id": 59,
+      "status": "COMPLETED",
+      "weight": 96.14859081573292,
+      "generation_time": 0.0,
+      "deadline": 20.260740318513875,
+      "assigned_vehicles": [
+        11
+      ],
+      "location_coords": [
+        2.5472444542340487,
+        22.180317348071295
+      ]
+    },
+    {
+      "task_id": 60,
+      "status": "COMPLETED",
+      "weight": 160.90294811824194,
+      "generation_time": 0.0,
+      "deadline": 12.702728540431965,
+      "assigned_vehicles": [
+        12
+      ],
+      "location_coords": [
+        66.54301538078505,
+        57.979771818770324
+      ]
+    },
+    {
+      "task_id": 61,
+      "status": "COMPLETED",
+      "weight": 150.69571949256675,
+      "generation_time": 0.0,
+      "deadline": 17.117651118975633,
+      "assigned_vehicles": [
+        1
+      ],
+      "location_coords": [
+        66.49997868477126,
+        57.71581775541525
+      ]
+    },
+    {
+      "task_id": 62,
+      "status": "COMPLETED",
+      "weight": 189.46602853699545,
+      "generation_time": 0.0,
+      "deadline": 21.137349485038435,
+      "assigned_vehicles": [
+        6
+      ],
+      "location_coords": [
+        40.50798643347835,
+        41.30916953803077
+      ]
+    },
+    {
+      "task_id": 63,
+      "status": "COMPLETED",
+      "weight": 146.19400582050105,
+      "generation_time": 0.0,
+      "deadline": 22.520144423442634,
+      "assigned_vehicles": [
+        9
+      ],
+      "location_coords": [
+        13.953034897307834,
+        21.360773345581
+      ]
+    },
+    {
+      "task_id": 64,
+      "status": "COMPLETED",
+      "weight": 153.5620505809836,
+      "generation_time": 0.0,
+      "deadline": 18.956387224292335,
+      "assigned_vehicles": [
+        14
+      ],
+      "location_coords": [
+        54.83463176799751,
+        35.130278353167654
+      ]
+    },
+    {
+      "task_id": 65,
+      "status": "COMPLETED",
+      "weight": 143.17105811135866,
+      "generation_time": 0.0,
+      "deadline": 14.499006322866093,
+      "assigned_vehicles": [
+        13
+      ],
+      "location_coords": [
+        54.442007820499285,
+        41.058503682324165
+      ]
+    },
+    {
+      "task_id": 66,
+      "status": "COMPLETED",
+      "weight": 20.10701481128798,
+      "generation_time": 0.0,
+      "deadline": 21.429575339972786,
+      "assigned_vehicles": [
+        0
+      ],
+      "location_coords": [
+        32.969147212866254,
+        22.99288319409718
+      ]
+    },
+    {
+      "task_id": 67,
+      "status": "COMPLETED",
+      "weight": 167.80557444707188,
+      "generation_time": 0.0,
+      "deadline": 13.532409233576901,
+      "assigned_vehicles": [
+        2
+      ],
+      "location_coords": [
+        50.11438652090075,
+        56.19127999838746
+      ]
+    },
+    {
+      "task_id": 68,
+      "status": "COMPLETED",
+      "weight": 61.349385944816866,
+      "generation_time": 0.0,
+      "deadline": 14.649040166818295,
+      "assigned_vehicles": [
+        6
+      ],
+      "location_coords": [
+        23.94320887222957,
+        32.30192965870978
+      ]
+    },
+    {
+      "task_id": 69,
+      "status": "COMPLETED",
+      "weight": 196.78256846194293,
+      "generation_time": 0.0,
+      "deadline": 21.25618382211208,
+      "assigned_vehicles": [
+        8
+      ],
+      "location_coords": [
+        17.584012416934534,
+        39.76307275996723
+      ]
+    },
+    {
+      "task_id": 70,
+      "status": "COMPLETED",
+      "weight": 166.06054110939755,
+      "generation_time": 0.0,
+      "deadline": 22.188757424358776,
+      "assigned_vehicles": [
+        8
+      ],
+      "location_coords": [
+        61.976313098131335,
+        54.359937798681884
+      ]
+    },
+    {
+      "task_id": 71,
+      "status": "COMPLETED",
+      "weight": 42.64961537960383,
+      "generation_time": 0.0,
+      "deadline": 19.814347638974848,
+      "assigned_vehicles": [
+        8
+      ],
+      "location_coords": [
+        25.210998486022813,
+        33.22972137611917
+      ]
+    },
+    {
+      "task_id": 72,
+      "status": "COMPLETED",
+      "weight": 52.65274220897616,
+      "generation_time": 0.0,
+      "deadline": 23.403377185987907,
+      "assigned_vehicles": [
+        0
+      ],
+      "location_coords": [
+        52.30204441262964,
+        23.541617940012326
+      ]
+    }
+  ],
+  "charging_events": {
+    "0": [
+      {
+        "station": 45,
+        "energy": 2.234353592218355,
+        "time": 0.7793411153320164
+      },
+      {
+        "station": 48,
+        "energy": 1.1906513995769359,
+        "time": 0.532077439317888
+      },
+      {
+        "station": 43,
+        "energy": 79.32870742701712,
+        "time": 1.468753448269453
+      },
+      {
+        "station": 46,
+        "energy": 80.00000000000001,
+        "time": 12.965972869914069
+      }
+    ],
+    "1": [
+      {
+        "station": 52,
+        "energy": 3.997283746672693,
+        "time": 1.4553203345411703
+      },
+      {
+        "station": 42,
+        "energy": 2.1039304808902557,
+        "time": 13.559358816777802
+      },
+      {
+        "station": 49,
+        "energy": 1.2198758741983937,
+        "time": 113.73503288910905
+      },
+      {
+        "station": 41,
+        "energy": 0.8256218171088676,
+        "time": 19.061916045121478
+      },
+      {
+        "station": 43,
+        "energy": 2.0087176861918863,
+        "time": 0.6668643979990065
+      },
+      {
+        "station": 44,
+        "energy": 78.91561315810227,
+        "time": 100.24699470840754
+      }
+    ],
+    "2": [
+      {
+        "station": 43,
+        "energy": 1.7812734728710922,
+        "time": 4.3102130286529095
+      },
+      {
+        "station": 44,
+        "energy": 79.99999999999997,
+        "time": 5.3996451022636895
+      },
+      {
+        "station": 52,
+        "energy": 3.5446770596147843,
+        "time": 1.0795467771018252
+      },
+      {
+        "station": 50,
+        "energy": 79.99999999999999,
+        "time": 99.51782233837426
+      }
+    ],
+    "3": [
+      {
+        "station": 48,
+        "energy": 1.2365304098358934,
+        "time": 0.532077439317888
+      },
+      {
+        "station": 45,
+        "energy": 1.8674333785773314,
+        "time": 99.4986212899886
+      }
+    ],
+    "4": [
+      {
+        "station": 50,
+        "energy": 1.7804277232550731,
+        "time": 0.6576982186669795
+      },
+      {
+        "station": 42,
+        "energy": 80.00000000000006,
+        "time": 1.77937711949005
+      },
+      {
+        "station": 46,
+        "energy": 1.582932034696526,
+        "time": 0.6124738945520392
+      },
+      {
+        "station": 51,
+        "energy": 80.0,
+        "time": 11.505096697274496
+      }
+    ],
+    "5": [
+      {
+        "station": 46,
+        "energy": 79.99999999999996,
+        "time": 99.54451746999608
+      },
+      {
+        "station": 52,
+        "energy": 3.6377036805185554,
+        "time": 1.0795467771018248
+      },
+      {
+        "station": 42,
+        "energy": 1.9146690950474152,
+        "time": 9.377525747540796
+      }
+    ],
+    "6": [
+      {
+        "station": 42,
+        "energy": 2.036913253761412,
+        "time": 0.7343498197379859
+      },
+      {
+        "station": 49,
+        "energy": 1.0646452885627298,
+        "time": 99.5786193186479
+      }
+    ],
+    "7": [
+      {
+        "station": 41,
+        "energy": 0.7685957395511309,
+        "time": 3.567517830345224
+      },
+      {
+        "station": 42,
+        "energy": 1.6524618161338083,
+        "time": 15.298552970253468
+      }
+    ],
+    "8": [
+      {
+        "station": 44,
+        "energy": 2.615093699143415,
+        "time": 0.8333695648308463
+      },
+      {
+        "station": 43,
+        "energy": 79.79248298376667,
+        "time": 7.944851169388201
+      },
+      {
+        "station": 41,
+        "energy": 0.7680695537406734,
+        "time": 15.307147780204161
+      },
+      {
+        "station": 49,
+        "energy": 79.99999999999996,
+        "time": 19.81434763897485
+      },
+      {
+        "station": 50,
+        "energy": 1.8276048444473645,
+        "time": 19.260710211142495
+      },
+      {
+        "station": 47,
+        "energy": 4.0659755979172445,
+        "time": 23.759429606889853
+      }
+    ],
+    "9": [
+      {
+        "station": 52,
+        "energy": 4.074646819746519,
+        "time": 4.5255143857889095
+      },
+      {
+        "station": 42,
+        "energy": 2.1446497637459743,
+        "time": 23.144672396586742
+      },
+      {
+        "station": 51,
+        "energy": 2.372384762241495,
+        "time": 14.940116639476997
+      },
+      {
+        "station": 46,
+        "energy": 79.99999999999999,
+        "time": 115.84978645089689
+      }
+    ],
+    "10": [
+      {
+        "station": 42,
+        "energy": 80.00000000000004,
+        "time": 119.02403301143526
+      }
+    ],
+    "11": [
+      {
+        "station": 51,
+        "energy": 2.182123179650276,
+        "time": 0.7329876601882717
+      },
+      {
+        "station": 46,
+        "energy": 80.0,
+        "time": 2.151685158853777
+      },
+      {
+        "station": 44,
+        "energy": 2.635645492938039,
+        "time": 13.329601601881066
+      },
+      {
+        "station": 51,
+        "energy": 79.99999999999999,
+        "time": 20.864493433358675
+      },
+      {
+        "station": 52,
+        "energy": 3.7478664573179543,
+        "time": 20.260740318513882
+      }
+    ],
+    "12": [
+      {
+        "station": 44,
+        "energy": 2.753245628596005,
+        "time": 4.120715434601607
+      },
+      {
+        "station": 45,
+        "energy": 80.0,
+        "time": 100.04302423263255
+      },
+      {
+        "station": 42,
+        "energy": 2.2859163458270615,
+        "time": 6.9287337316315245
+      },
+      {
+        "station": 50,
+        "energy": 80.00000000000006,
+        "time": 99.57861931864794
+      },
+      {
+        "station": 51,
+        "energy": 2.279487556853809,
+        "time": 0.7329876601882717
+      },
+      {
+        "station": 44,
+        "energy": 79.99999999999994,
+        "time": 12.08833668744036
+      },
+      {
+        "station": 45,
+        "energy": 80.0,
+        "time": 18.898685607654315
+      }
+    ],
+    "13": [
+      {
+        "station": 45,
+        "energy": 2.536518068357779,
+        "time": 18.898685607654315
+      },
+      {
+        "station": 43,
+        "energy": 1.9975476057935566,
+        "time": 15.457883565273349
+      },
+      {
+        "station": 51,
+        "energy": 2.3143997157541065,
+        "time": 14.499006322866094
+      }
+    ],
+    "14": [
+      {
+        "station": 51,
+        "energy": 2.1459556213769275,
+        "time": 2.7305276322435788
+      },
+      {
+        "station": 46,
+        "energy": 1.1794574253491987,
+        "time": 23.98711131850459
+      },
+      {
+        "station": 45,
+        "energy": 2.3519080003615187,
+        "time": 0.7793411153320164
+      },
+      {
+        "station": 48,
+        "energy": 4.210100879406767,
+        "time": 4.913991964420319
+      }
+    ],
+    "15": [
+      {
+        "station": 51,
+        "energy": 2.0695253907294955,
+        "time": 7.57199914109637
+      },
+      {
+        "station": 45,
+        "energy": 2.2681425817580276,
+        "time": 0.7793411153320164
+      },
+      {
+        "station": 44,
+        "energy": 79.99999999999996,
+        "time": 14.800881446593962
+      }
+    ]
+  }
+}

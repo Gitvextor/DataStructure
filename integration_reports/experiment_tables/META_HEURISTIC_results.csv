@@ -1,0 +1,4 @@
+﻿method,scale,num_vehicles,battery_capacity,vehicle_capacity,duration_min,duration_hour,num_tasks,completed_tasks,failed_tasks,pending_tasks,completion_rate,total_cost,total_distance,charging_cost,distance_cost,delay_cost,failure_penalty,runtime,map_path,result_file
+META_HEURISTIC,small,5,80.0,260.0,360,6.0,10,10,0,0,100.0,462.7016,231.3508,0.0,462.7016,0.0,0.0,0.46,lastMap\map_small_fixed.json,resultOutput\dynamic\meta_heuristic_small_result.json
+META_HEURISTIC,medium,10,80.0,260.0,720,12.0,29,22,7,0,75.8621,4568.7719,534.386,0.0,1068.7719,0.0,3500.0,2.046,lastMap\map_medium_fixed.json,resultOutput\dynamic\meta_heuristic_medium_result.json
+META_HEURISTIC,large,16,80.0,260.0,1440,24.0,70,50,20,0,71.4286,13346.9079,1673.4539,0.0,3346.9079,0.0,10000.0,8.0569,lastMap\map_large_fixed.json,resultOutput\dynamic\meta_heuristic_large_result.json

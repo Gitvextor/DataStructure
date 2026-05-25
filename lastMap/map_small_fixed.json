@@ -1,0 +1,1074 @@
+{
+  "city_size": 42.0,
+  "random_seed": 101,
+  "depot_id": 0,
+  "station_ids": [
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "task_node_ids": [],
+  "road_node_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "station_details": {
+    "17": {
+      "type": "RS",
+      "num_slots": 4,
+      "charging_rate": 1.25,
+      "base_cost": 0.6072,
+      "service_fee": 1.2
+    },
+    "18": {
+      "type": "BSS",
+      "swap_time": 6.0,
+      "swap_cost": 55.0
+    },
+    "19": {
+      "type": "RS",
+      "num_slots": 4,
+      "charging_rate": 1.25,
+      "base_cost": 0.6072,
+      "service_fee": 1.2
+    },
+    "20": {
+      "type": "RS",
+      "num_slots": 4,
+      "charging_rate": 1.25,
+      "base_cost": 0.6072,
+      "service_fee": 1.2
+    },
+    "21": {
+      "type": "RS",
+      "num_slots": 4,
+      "charging_rate": 1.25,
+      "base_cost": 0.6072,
+      "service_fee": 1.2
+    }
+  },
+  "one_way_edges": [
+    [
+      13,
+      17
+    ],
+    [
+      0,
+      18
+    ]
+  ],
+  "current_time": 0.0,
+  "next_node_id": 22,
+  "num_road_nodes": 16,
+  "graph_neighbor_k": 3,
+  "one_way_street_count": 2,
+  "node_positions": {
+    "0": [
+      21.0,
+      21.0
+    ],
+    "1": [
+      39.628365235643265,
+      15.095683400346072
+    ],
+    "2": [
+      32.96182730273904,
+      24.833683779635294
+    ],
+    "3": [
+      12.361799570270984,
+      38.7544788297624
+    ],
+    "4": [
+      36.51192487649992,
+      15.29381390420196
+    ],
+    "5": [
+      40.87342621458155,
+      9.430021890875512
+    ],
+    "6": [
+      33.83082645298113,
+      28.59764171379545
+    ],
+    "7": [
+      19.7845418914794,
+      1.2938297631424067
+    ],
+    "8": [
+      37.58152452947747,
+      24.09256600021634
+    ],
+    "9": [
+      16.392946821433448,
+      14.896519563025926
+    ],
+    "10": [
+      27.382866817337014,
+      14.575193833732389
+    ],
+    "11": [
+      21.318356142265138,
+      15.579299513833064
+    ],
+    "12": [
+      2.318519865782826,
+      10.517186413847416
+    ],
+    "13": [
+      35.32044760472985,
+      34.362485414264384
+    ],
+    "14": [
+      28.027667901906497,
+      19.764678826119525
+    ],
+    "15": [
+      40.73346869405708,
+      35.29095166714323
+    ],
+    "16": [
+      10.29283337264934,
+      23.836977754262545
+    ],
+    "17": [
+      40.14995238521597,
+      32.995937712934094
+    ],
+    "18": [
+      15.512711748739386,
+      19.736793969536375
+    ],
+    "19": [
+      21.74872674596365,
+      37.87952287120677
+    ],
+    "20": [
+      30.00041291578979,
+      16.72179278756334
+    ],
+    "21": [
+      19.405736686088098,
+      3.87701185498458
+    ]
+  },
+  "nodes": {
+    "0": {
+      "node_type": "depot"
+    },
+    "1": {
+      "node_type": "road"
+    },
+    "2": {
+      "node_type": "road"
+    },
+    "3": {
+      "node_type": "road"
+    },
+    "4": {
+      "node_type": "road"
+    },
+    "5": {
+      "node_type": "road"
+    },
+    "6": {
+      "node_type": "road"
+    },
+    "7": {
+      "node_type": "road"
+    },
+    "8": {
+      "node_type": "road"
+    },
+    "9": {
+      "node_type": "road"
+    },
+    "10": {
+      "node_type": "road"
+    },
+    "11": {
+      "node_type": "road"
+    },
+    "12": {
+      "node_type": "road"
+    },
+    "13": {
+      "node_type": "road"
+    },
+    "14": {
+      "node_type": "road"
+    },
+    "15": {
+      "node_type": "road"
+    },
+    "16": {
+      "node_type": "road"
+    },
+    "17": {
+      "node_type": "station",
+      "station_type": "RS"
+    },
+    "18": {
+      "node_type": "station",
+      "station_type": "BSS"
+    },
+    "19": {
+      "node_type": "station",
+      "station_type": "RS"
+    },
+    "20": {
+      "node_type": "station",
+      "station_type": "RS"
+    },
+    "21": {
+      "node_type": "station",
+      "station_type": "RS"
+    }
+  },
+  "edges": [
+    {
+      "u": 0,
+      "v": 14,
+      "distance": 7.135414111467133,
+      "base_travel_time": 10.193448730667335,
+      "travel_time": 10.193448903438583,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 11,
+      "distance": 5.430040920108098,
+      "base_travel_time": 7.75720131444014,
+      "travel_time": 7.757201445918836,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 17,
+      "distance": 22.59697320369773,
+      "base_travel_time": 32.281390290996754,
+      "travel_time": 32.28139083814191,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 20,
+      "distance": 9.96546484652175,
+      "base_travel_time": 14.23637835217393,
+      "travel_time": 14.236378593469777,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 16,
+      "distance": 11.076635769223083,
+      "base_travel_time": 15.823765384604405,
+      "travel_time": 15.823765652805262,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 19,
+      "distance": 16.89612038604465,
+      "base_travel_time": 24.137314837206645,
+      "travel_time": 24.13731524631588,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 9,
+      "distance": 7.647052532490241,
+      "base_travel_time": 10.924360760700344,
+      "travel_time": 10.924360945859997,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 21,
+      "distance": 17.197046215220332,
+      "base_travel_time": 24.56720887888619,
+      "travel_time": 24.567209295281803,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 0,
+      "v": 18,
+      "distance": 5.630810050767335,
+      "base_travel_time": 8.04401435823905,
+      "travel_time": 8.04401449457901,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 1,
+      "v": 5,
+      "distance": 5.800853142527483,
+      "base_travel_time": 8.286933060753547,
+      "travel_time": 8.286933149189593,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 1,
+      "v": 8,
+      "distance": 9.226779145089889,
+      "base_travel_time": 13.181113064414127,
+      "travel_time": 13.18111320507962,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 1,
+      "v": 4,
+      "distance": 3.1227321704968074,
+      "base_travel_time": 4.461045957852582,
+      "travel_time": 4.461046005459732,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 2,
+      "v": 8,
+      "distance": 4.678766721018011,
+      "base_travel_time": 6.683952458597159,
+      "travel_time": 6.683952529926603,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 2,
+      "v": 14,
+      "distance": 7.073947993277272,
+      "base_travel_time": 10.105639990396103,
+      "travel_time": 10.105640098240928,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 2,
+      "v": 6,
+      "distance": 3.862970211281556,
+      "base_travel_time": 5.518528873259366,
+      "travel_time": 5.518528942544471,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 3,
+      "v": 16,
+      "distance": 15.06029413605326,
+      "base_travel_time": 21.514705908647514,
+      "travel_time": 21.51470617876455,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 3,
+      "v": 19,
+      "distance": 9.42761633347314,
+      "base_travel_time": 13.468023333533056,
+      "travel_time": 13.468023477260383,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 3,
+      "v": 18,
+      "distance": 19.27694438958858,
+      "base_travel_time": 27.53849198512654,
+      "travel_time": 27.538492330872185,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 4,
+      "v": 5,
+      "distance": 7.3079922480554735,
+      "base_travel_time": 10.439988925793534,
+      "travel_time": 10.439989037206445,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 4,
+      "v": 8,
+      "distance": 8.863525363238216,
+      "base_travel_time": 12.66217909034031,
+      "travel_time": 12.66217924931391,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 4,
+      "v": 20,
+      "distance": 6.666251698353211,
+      "base_travel_time": 9.52321671193316,
+      "travel_time": 9.523216831497102,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 4,
+      "v": 1,
+      "distance": 3.1227321704968074,
+      "base_travel_time": 4.461045957852582,
+      "travel_time": 4.461046005459732,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 5,
+      "v": 4,
+      "distance": 7.3079922480554735,
+      "base_travel_time": 10.439988925793534,
+      "travel_time": 10.439989037206445,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 5,
+      "v": 1,
+      "distance": 5.800853142527483,
+      "base_travel_time": 8.286933060753547,
+      "travel_time": 8.286933149189593,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 5,
+      "v": 20,
+      "distance": 13.091689768913945,
+      "base_travel_time": 18.70241395559135,
+      "travel_time": 18.702414190400074,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 6,
+      "v": 15,
+      "distance": 9.614929434991737,
+      "base_travel_time": 13.735613478559623,
+      "travel_time": 13.735613651010189,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 6,
+      "v": 8,
+      "distance": 5.862034053646711,
+      "base_travel_time": 8.374334362352444,
+      "travel_time": 8.37433450429108,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 6,
+      "v": 17,
+      "distance": 7.699114250579857,
+      "base_travel_time": 10.99873464368551,
+      "travel_time": 10.998734781774573,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 6,
+      "v": 13,
+      "distance": 5.954191302483784,
+      "base_travel_time": 8.505987574976833,
+      "travel_time": 8.505987681769469,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 6,
+      "v": 19,
+      "distance": 15.23582787874092,
+      "base_travel_time": 21.765468398201318,
+      "travel_time": 21.765468671466675,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 6,
+      "v": 2,
+      "distance": 3.862970211281556,
+      "base_travel_time": 5.518528873259366,
+      "travel_time": 5.518528942544471,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 7,
+      "v": 9,
+      "distance": 14.019132887272848,
+      "base_travel_time": 20.027332696104068,
+      "travel_time": 20.02733294754714,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 7,
+      "v": 21,
+      "distance": 2.610808898262309,
+      "base_travel_time": 3.7297269975175844,
+      "travel_time": 3.729727037320284,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 7,
+      "v": 11,
+      "distance": 14.367575722918993,
+      "base_travel_time": 20.52510817559856,
+      "travel_time": 20.5251084332912,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 8,
+      "v": 2,
+      "distance": 4.678766721018011,
+      "base_travel_time": 6.683952458597159,
+      "travel_time": 6.683952529926603,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 8,
+      "v": 6,
+      "distance": 5.862034053646711,
+      "base_travel_time": 8.374334362352444,
+      "travel_time": 8.37433450429108,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 8,
+      "v": 4,
+      "distance": 8.863525363238216,
+      "base_travel_time": 12.66217909034031,
+      "travel_time": 12.66217924931391,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 8,
+      "v": 1,
+      "distance": 9.226779145089889,
+      "base_travel_time": 13.181113064414127,
+      "travel_time": 13.18111320507962,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 9,
+      "v": 11,
+      "distance": 4.972508968213118,
+      "base_travel_time": 7.103584240304454,
+      "travel_time": 7.1035843607048355,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 9,
+      "v": 16,
+      "distance": 10.823270150804085,
+      "base_travel_time": 15.461814501148693,
+      "travel_time": 15.461814763214756,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 9,
+      "v": 7,
+      "distance": 14.019132887272848,
+      "base_travel_time": 20.027332696104068,
+      "travel_time": 20.02733294754714,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 9,
+      "v": 12,
+      "distance": 14.740015365034008,
+      "base_travel_time": 21.05716480719144,
+      "travel_time": 21.05716507156405,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 9,
+      "v": 0,
+      "distance": 7.647052532490241,
+      "base_travel_time": 10.924360760700344,
+      "travel_time": 10.924360945859997,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 9,
+      "v": 21,
+      "distance": 11.423942090896137,
+      "base_travel_time": 16.319917272708768,
+      "travel_time": 16.319917549319022,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 9,
+      "v": 18,
+      "distance": 4.919661585263849,
+      "base_travel_time": 7.0280879789483555,
+      "travel_time": 7.028088098069132,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 10,
+      "v": 11,
+      "distance": 6.147073933577762,
+      "base_travel_time": 8.781534190825374,
+      "travel_time": 8.781534301077496,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 10,
+      "v": 14,
+      "distance": 5.229390301447512,
+      "base_travel_time": 7.470557573496445,
+      "travel_time": 7.4705576532203395,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 10,
+      "v": 20,
+      "distance": 3.3851786727015605,
+      "base_travel_time": 4.835969532430801,
+      "travel_time": 4.835969593146377,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 11,
+      "v": 9,
+      "distance": 4.972508968213118,
+      "base_travel_time": 7.103584240304454,
+      "travel_time": 7.1035843607048355,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 11,
+      "v": 0,
+      "distance": 5.430040920108098,
+      "base_travel_time": 7.75720131444014,
+      "travel_time": 7.757201445918836,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 11,
+      "v": 10,
+      "distance": 6.147073933577762,
+      "base_travel_time": 8.781534190825374,
+      "travel_time": 8.781534301077496,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 11,
+      "v": 21,
+      "distance": 11.857556646905993,
+      "base_travel_time": 16.939366638437132,
+      "travel_time": 16.939366851110805,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 11,
+      "v": 7,
+      "distance": 14.367575722918993,
+      "base_travel_time": 20.52510817559856,
+      "travel_time": 20.5251084332912,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 12,
+      "v": 16,
+      "distance": 15.524384601587002,
+      "base_travel_time": 22.17769228798143,
+      "travel_time": 22.177692566422255,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 12,
+      "v": 18,
+      "distance": 16.096206476222704,
+      "base_travel_time": 22.994580680318148,
+      "travel_time": 22.994580925710476,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 12,
+      "v": 9,
+      "distance": 14.740015365034008,
+      "base_travel_time": 21.05716480719144,
+      "travel_time": 21.05716507156405,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 13,
+      "v": 17,
+      "distance": 5.019120345712919,
+      "base_travel_time": 7.170171922447027,
+      "travel_time": 7.170171998965282,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 13,
+      "v": 19,
+      "distance": 14.020027087770025,
+      "base_travel_time": 20.02861012538575,
+      "travel_time": 20.028610339125994,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 13,
+      "v": 6,
+      "distance": 5.954191302483784,
+      "base_travel_time": 8.505987574976833,
+      "travel_time": 8.505987681769469,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 13,
+      "v": 15,
+      "distance": 5.492071275596872,
+      "base_travel_time": 7.845816107995532,
+      "travel_time": 7.84581619172409,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 14,
+      "v": 0,
+      "distance": 7.135414111467133,
+      "base_travel_time": 10.193448730667335,
+      "travel_time": 10.193448903438583,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 14,
+      "v": 2,
+      "distance": 7.073947993277272,
+      "base_travel_time": 10.105639990396103,
+      "travel_time": 10.105640098240928,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 14,
+      "v": 10,
+      "distance": 5.229390301447512,
+      "base_travel_time": 7.470557573496445,
+      "travel_time": 7.4705576532203395,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 14,
+      "v": 20,
+      "distance": 3.626413977118655,
+      "base_travel_time": 5.180591395883793,
+      "travel_time": 5.180591460926094,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 15,
+      "v": 6,
+      "distance": 9.614929434991737,
+      "base_travel_time": 13.735613478559623,
+      "travel_time": 13.735613651010189,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 15,
+      "v": 17,
+      "distance": 2.3680330092079007,
+      "base_travel_time": 3.38290429886843,
+      "travel_time": 3.382904334969926,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 15,
+      "v": 13,
+      "distance": 5.492071275596872,
+      "base_travel_time": 7.845816107995532,
+      "travel_time": 7.84581619172409,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 16,
+      "v": 12,
+      "distance": 15.524384601587002,
+      "base_travel_time": 22.17769228798143,
+      "travel_time": 22.177692566422255,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 16,
+      "v": 3,
+      "distance": 15.06029413605326,
+      "base_travel_time": 21.514705908647514,
+      "travel_time": 21.51470617876455,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 16,
+      "v": 9,
+      "distance": 10.823270150804085,
+      "base_travel_time": 15.461814501148693,
+      "travel_time": 15.461814763214756,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 16,
+      "v": 0,
+      "distance": 11.076635769223083,
+      "base_travel_time": 15.823765384604405,
+      "travel_time": 15.823765652805262,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 16,
+      "v": 18,
+      "distance": 6.637668064139986,
+      "base_travel_time": 9.48238294877141,
+      "travel_time": 9.482383067822685,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 17,
+      "v": 0,
+      "distance": 22.59697320369773,
+      "base_travel_time": 32.281390290996754,
+      "travel_time": 32.28139083814191,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 17,
+      "v": 15,
+      "distance": 2.3680330092079007,
+      "base_travel_time": 3.38290429886843,
+      "travel_time": 3.382904334969926,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 17,
+      "v": 6,
+      "distance": 7.699114250579857,
+      "base_travel_time": 10.99873464368551,
+      "travel_time": 10.998734781774573,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 18,
+      "v": 3,
+      "distance": 19.27694438958858,
+      "base_travel_time": 27.53849198512654,
+      "travel_time": 27.538492330872185,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 18,
+      "v": 12,
+      "distance": 16.096206476222704,
+      "base_travel_time": 22.994580680318148,
+      "travel_time": 22.994580925710476,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 18,
+      "v": 16,
+      "distance": 6.637668064139986,
+      "base_travel_time": 9.48238294877141,
+      "travel_time": 9.482383067822685,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 18,
+      "v": 9,
+      "distance": 4.919661585263849,
+      "base_travel_time": 7.0280879789483555,
+      "travel_time": 7.028088098069132,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 19,
+      "v": 3,
+      "distance": 9.42761633347314,
+      "base_travel_time": 13.468023333533056,
+      "travel_time": 13.468023477260383,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 19,
+      "v": 0,
+      "distance": 16.89612038604465,
+      "base_travel_time": 24.137314837206645,
+      "travel_time": 24.13731524631588,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 19,
+      "v": 13,
+      "distance": 14.020027087770025,
+      "base_travel_time": 20.02861012538575,
+      "travel_time": 20.028610339125994,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 19,
+      "v": 6,
+      "distance": 15.23582787874092,
+      "base_travel_time": 21.765468398201318,
+      "travel_time": 21.765468671466675,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 20,
+      "v": 0,
+      "distance": 9.96546484652175,
+      "base_travel_time": 14.23637835217393,
+      "travel_time": 14.236378593469777,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 20,
+      "v": 4,
+      "distance": 6.666251698353211,
+      "base_travel_time": 9.52321671193316,
+      "travel_time": 9.523216831497102,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 20,
+      "v": 10,
+      "distance": 3.3851786727015605,
+      "base_travel_time": 4.835969532430801,
+      "travel_time": 4.835969593146377,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 20,
+      "v": 14,
+      "distance": 3.626413977118655,
+      "base_travel_time": 5.180591395883793,
+      "travel_time": 5.180591460926094,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 20,
+      "v": 5,
+      "distance": 13.091689768913945,
+      "base_travel_time": 18.70241395559135,
+      "travel_time": 18.702414190400074,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 21,
+      "v": 7,
+      "distance": 2.610808898262309,
+      "base_travel_time": 3.7297269975175844,
+      "travel_time": 3.729727037320284,
+      "road_level": "smooth",
+      "normal_congestion_coefficient": 0.85
+    },
+    {
+      "u": 21,
+      "v": 9,
+      "distance": 11.423942090896137,
+      "base_travel_time": 16.319917272708768,
+      "travel_time": 16.319917549319022,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    },
+    {
+      "u": 21,
+      "v": 11,
+      "distance": 11.857556646905993,
+      "base_travel_time": 16.939366638437132,
+      "travel_time": 16.939366851110805,
+      "road_level": "normal",
+      "normal_congestion_coefficient": 1.0
+    },
+    {
+      "u": 21,
+      "v": 0,
+      "distance": 17.197046215220332,
+      "base_travel_time": 24.56720887888619,
+      "travel_time": 24.567209295281803,
+      "road_level": "busy",
+      "normal_congestion_coefficient": 1.35
+    }
+  ]
+}

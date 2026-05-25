@@ -1,0 +1,4 @@
+﻿method,scale,num_vehicles,battery_capacity,vehicle_capacity,duration_min,duration_hour,num_tasks,completed_tasks,failed_tasks,pending_tasks,completion_rate,total_cost,total_distance,charging_cost,distance_cost,delay_cost,failure_penalty,runtime,map_path,result_file
+GUROBI,small,5,80.0,260.0,360,6.0,24,21,3,0,87.5,292.107,292.107,0.0,0.0,0.0,0.0,0.6231,lastMap\map_small_fixed.json,gurobiOutput\gurobi_small_result.json
+GUROBI,medium,10,80.0,260.0,720,12.0,45,41,4,0,91.1111,716.0989,716.0989,0.0,0.0,0.0,0.0,2.942,lastMap\map_medium_fixed.json,gurobiOutput\gurobi_medium_result.json
+GUROBI,large,16,80.0,260.0,1440,24.0,72,65,7,0,90.2778,1651.1146,1651.1146,0.0,0.0,0.0,0.0,15.2757,lastMap\map_large_fixed.json,gurobiOutput\gurobi_large_result.json

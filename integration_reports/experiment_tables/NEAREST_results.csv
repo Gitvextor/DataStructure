@@ -1,0 +1,4 @@
+﻿method,scale,num_vehicles,battery_capacity,vehicle_capacity,duration_min,duration_hour,num_tasks,completed_tasks,failed_tasks,pending_tasks,completion_rate,total_cost,total_distance,charging_cost,distance_cost,delay_cost,failure_penalty,runtime,map_path,result_file
+NEAREST,small,5,80.0,260.0,360,6.0,10,9,1,0,90.0,944.5887,222.2943,0.0,444.5887,0.0,500.0,0.0367,lastMap\map_small_fixed.json,resultOutput\dynamic\nearest_small_result.json
+NEAREST,medium,10,80.0,260.0,720,12.0,29,23,6,0,79.3103,4158.5455,579.2727,0.0,1158.5455,0.0,3000.0,0.1719,lastMap\map_medium_fixed.json,resultOutput\dynamic\nearest_medium_result.json
+NEAREST,large,16,80.0,260.0,1440,24.0,70,49,21,0,70.0,14608.8214,2054.4107,0.0,4108.8214,0.0,10500.0,0.7322,lastMap\map_large_fixed.json,resultOutput\dynamic\nearest_large_result.json
