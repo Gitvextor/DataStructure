@@ -1,0 +1,114 @@
+{
+  "scenario_id": "light_small_v5_b80_c260_seed42",
+  "suite": "light",
+  "scale": "small",
+  "seed": 42,
+  "map_path": "lastMap\\map_small_fixed.json",
+  "duration": 360.0,
+  "num_vehicles": 5,
+  "max_battery": 80.0,
+  "max_capacity": 260.0,
+  "consumption_rate": 0.08,
+  "task_count": 9,
+  "tasks": [
+    {
+      "task_id": 1,
+      "location_coords": [
+        10.151155688942952,
+        19.635886471564017
+      ],
+      "weight": 83.15060574570185,
+      "generation_time": 25.0,
+      "deadline": 281.6709022694912,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 2,
+      "location_coords": [
+        30.316813241617485,
+        35.576694750888976
+      ],
+      "weight": 184.5301967777847,
+      "generation_time": 75.0,
+      "deadline": 344.89074101616563,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 3,
+      "location_coords": [
+        1.9094329826985172,
+        32.91502670469051
+      ],
+      "weight": 37.64196158652315,
+      "generation_time": 80.0,
+      "deadline": 363.0753308193429,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 4,
+      "location_coords": [
+        7.36244880633371,
+        5.137984474537973
+      ],
+      "weight": 92.82622580117996,
+      "generation_time": 100.0,
+      "deadline": 377.88320876243046,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 5,
+      "location_coords": [
+        22.59853523613369,
+        31.781650838281816
+      ],
+      "weight": 130.54430658501758,
+      "generation_time": 150.0,
+      "deadline": 467.1607491197864,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 6,
+      "location_coords": [
+        40.310116869628494,
+        35.819119177642335
+      ],
+      "weight": 137.50786862417726,
+      "generation_time": 180.0,
+      "deadline": 471.6889082786854,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 7,
+      "location_coords": [
+        41.52466406744747,
+        18.761281349377835
+      ],
+      "weight": 144.19593107966017,
+      "generation_time": 260.0,
+      "deadline": 540.668618308832,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 8,
+      "location_coords": [
+        22.000731150916096,
+        26.09477654528042
+      ],
+      "weight": 61.68380907452503,
+      "generation_time": 270.0,
+      "deadline": 560.9813925629934,
+      "service_time": 4.0
+    },
+    {
+      "task_id": 9,
+      "location_coords": [
+        18.52177272369056,
+        5.355000656742593
+      ],
+      "weight": 140.84287543073557,
+      "generation_time": 290.0,
+      "deadline": 557.2585991407963,
+      "service_time": 4.0
+    }
+  ]
+}

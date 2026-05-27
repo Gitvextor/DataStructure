@@ -1,0 +1,4 @@
+﻿method,scale,num_vehicles,battery_capacity,vehicle_capacity,duration_min,duration_hour,num_tasks,completed_tasks,failed_tasks,pending_tasks,completion_rate,total_cost,total_distance,charging_cost,distance_cost,delay_cost,failure_penalty,runtime,map_path,result_file
+REGRET,small,5,80.0,260.0,360,6.0,10,10,0,0,100.0,462.7016,231.3508,0.0,462.7016,0.0,0.0,0.032,lastMap\map_small_fixed.json,resultOutput\dynamic\regret_small_result.json
+REGRET,medium,10,80.0,260.0,720,12.0,29,22,7,0,75.8621,4470.5362,485.2681,0.0,970.5362,0.0,3500.0,0.2457,lastMap\map_medium_fixed.json,resultOutput\dynamic\regret_medium_result.json
+REGRET,large,16,80.0,260.0,1440,24.0,70,46,24,0,65.7143,14927.3908,1463.6954,0.0,2927.3908,0.0,12000.0,1.1934,lastMap\map_large_fixed.json,resultOutput\dynamic\regret_large_result.json

@@ -1,0 +1,46 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+.idea/
+.vscode/
+
+# Generated outputs
+output/
+outputs/
+resultOutput/
+results/
+
+# Logs
+logs/
+logs_v2/
+logs_v3/
+logs_v4/
+*.log
+
+# Backup files
+backups/
+
+# Large model/checkpoint/archive files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.pt
+*.pth
+*.pkl
+*.onnx
+*.h5
+
+# OS files
+.DS_Store
+Thumbs.db

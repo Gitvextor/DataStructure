@@ -1,0 +1,189 @@
+统一 Scenario / Gurobi 对比使用说明
+====================================
+
+一、核心结论
+------------
+
+1. 原来的普通随机仿真模式不变。
+2. 只有在 GUI 左侧 “Gurobi对比场景” 下拉框选择：
+   - 标准对比场景
+   - 轻量对比场景
+   时，系统才会启用 scenarios/ 目录下的统一场景输入。
+3. 选择标准/轻量场景后，GUI 里的车辆数目、单车电量上限、单车载重上限必须和目标 scenario 文件一致。
+4. 如果 GUI 参数和 scenario 文件不一致，系统会生成一个新的 scenario_id，导致找不到队友跑好的 Gurobi 结果文件。
+
+
+二、固定公共参数
+----------------
+
+seed = 42
+consumption_rate = 0.08
+capacity = 260
+
+地图文件：
+small  -> lastMap/map_small_fixed.json
+medium -> lastMap/map_medium_fixed.json
+large  -> lastMap/map_large_fixed.json
+
+
+三、标准对比场景 standard
+------------------------
+
+用途：
+主报告、最终展示、动态策略 vs Gurobi 静态最优对比。
+
+任务规模：
+small  -> 24 tasks, duration = 360
+medium -> 45 tasks, duration = 720
+large  -> 72 tasks, duration = 1440
+
+补能压力组：
+1. scenarios/standard_small_v5_b6_c260_seed42.json
+   GUI 设置：scale=small, vehicles=5, battery=6, capacity=260
+   Gurobi 输出命名：gurobi_standard_small_v5_b6_c260_seed42_result.json
+
+2. scenarios/standard_medium_v10_b8_c260_seed42.json
+   GUI 设置：scale=medium, vehicles=10, battery=8, capacity=260
+   Gurobi 输出命名：gurobi_standard_medium_v10_b8_c260_seed42_result.json
+
+3. scenarios/standard_large_v16_b16_c260_seed42.json
+   GUI 设置：scale=large, vehicles=16, battery=16, capacity=260
+   Gurobi 输出命名：gurobi_standard_large_v16_b16_c260_seed42_result.json
+
+现实基准组：
+4. scenarios/standard_small_v5_b80_c260_seed42.json
+   GUI 设置：scale=small, vehicles=5, battery=80, capacity=260
+   Gurobi 输出命名：gurobi_standard_small_v5_b80_c260_seed42_result.json
+
+5. scenarios/standard_medium_v10_b80_c260_seed42.json
+   GUI 设置：scale=medium, vehicles=10, battery=80, capacity=260
+   Gurobi 输出命名：gurobi_standard_medium_v10_b80_c260_seed42_result.json
+
+6. scenarios/standard_large_v16_b80_c260_seed42.json
+   GUI 设置：scale=large, vehicles=16, battery=80, capacity=260
+   Gurobi 输出命名：gurobi_standard_large_v16_b80_c260_seed42_result.json
+
+
+四、轻量对比场景 light
+---------------------
+
+用途：
+Hyper_Heuristic 计算量较大时使用。注意：只要进入同一张对比图，所有算法和 Gurobi 都必须使用同一个 light scenario。
+
+任务规模：
+small  -> 9 tasks, duration = 360
+medium -> 17 tasks, duration = 720
+large  -> 35 tasks, duration = 1440
+
+补能压力组：
+7. scenarios/light_small_v5_b6_c260_seed42.json
+   GUI 设置：scale=small, vehicles=5, battery=6, capacity=260
+   Gurobi 输出命名：gurobi_light_small_v5_b6_c260_seed42_result.json
+
+8. scenarios/light_medium_v10_b8_c260_seed42.json
+   GUI 设置：scale=medium, vehicles=10, battery=8, capacity=260
+   Gurobi 输出命名：gurobi_light_medium_v10_b8_c260_seed42_result.json
+
+9. scenarios/light_large_v16_b16_c260_seed42.json
+   GUI 设置：scale=large, vehicles=16, battery=16, capacity=260
+   Gurobi 输出命名：gurobi_light_large_v16_b16_c260_seed42_result.json
+
+现实基准组：
+10. scenarios/light_small_v5_b80_c260_seed42.json
+    GUI 设置：scale=small, vehicles=5, battery=80, capacity=260
+    Gurobi 输出命名：gurobi_light_small_v5_b80_c260_seed42_result.json
+
+11. scenarios/light_medium_v10_b80_c260_seed42.json
+    GUI 设置：scale=medium, vehicles=10, battery=80, capacity=260
+    Gurobi 输出命名：gurobi_light_medium_v10_b80_c260_seed42_result.json
+
+12. scenarios/light_large_v16_b80_c260_seed42.json
+    GUI 设置：scale=large, vehicles=16, battery=80, capacity=260
+    Gurobi 输出命名：gurobi_light_large_v16_b80_c260_seed42_result.json
+
+
+五、给 Gurobi 同学的操作要求
+---------------------------
+
+1. 直接使用 scenarios/ 目录下对应的 JSON 文件作为输入。
+2. Gurobi 必须读取 JSON 中的这些字段：
+   scenario_id
+   suite
+   scale
+   seed
+   map_path
+   duration
+   num_vehicles
+   max_battery
+   max_capacity
+   consumption_rate
+   task_count
+   tasks
+
+3. 每个 task 至少使用：
+   task_id
+   location_coords
+   weight
+   generation_time
+   deadline
+   service_time
+
+4. Gurobi 输出 JSON 必须放到：
+   gurobiOutput/
+
+5. Gurobi 输出文件命名必须是：
+   gurobi_{scenario_id}_result.json
+
+6. Gurobi 输出 JSON 中也要原样写回这些元数据，UI 会用它们判断是否能公平比较：
+   scenario_id
+   scale
+   map_path
+   num_vehicles
+   max_battery
+   max_capacity
+   consumption_rate
+   task_count
+
+7. 建议 Gurobi 输出至少包含这些结果字段：
+   total_cost
+   distance_cost
+   charging_cost
+   delay_penalty 或 delay_cost
+   failure_penalty
+   completed_tasks
+   failed_tasks
+   completion_rate
+   vehicle_routes
+   task_results
+   charging_events
+   runtime
+   solve_status
+
+
+六、你的 UI 使用流程
+-------------------
+
+1. 把队友生成的 Gurobi 结果 JSON 放入 gurobiOutput/。
+2. 打开 GUI。
+3. 选择地图规模 scale。
+4. 设置车辆数目、单车电量上限、单车载重上限，必须和对应 scenario 一致。
+5. 在 “Gurobi对比场景” 选择：
+   - 标准对比场景，或
+   - 轻量对比场景。
+6. 选择动态策略并点击开始仿真。
+7. 如果 gurobiOutput/ 中存在同 scenario_id 的 Gurobi 文件，雷达图会显示：
+   当前动态策略 vs Gurobi 静态最优。
+8. 如果没有对应 Gurobi 文件，动态仿真仍会正常运行，只是雷达图不会显示 Gurobi 基准线。
+
+
+七、重要提醒
+------------
+
+普通随机仿真：
+不要求改参数，按原项目自由设置即可。
+
+Gurobi 对比场景：
+必须按本说明中的参数设置。否则 scenario_id 不一致，无法和队友跑出的 Gurobi 文件匹配。
+
+Hyper_Heuristic：
+如果运行标准场景太慢，请使用 light 轻量场景。但 light 场景下也必须让所有算法和 Gurobi 使用同一份 light scenario，不能让 Hyper 单独减少任务量后再和 standard 场景比较。

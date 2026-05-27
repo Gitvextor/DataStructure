@@ -1,0 +1,223 @@
+{
+  "scenario_id": "light_medium_v10_b8_c260_seed42",
+  "solve_status": "OPTIMAL",
+  "solve_time_seconds": 13.69672966003418,
+  "total_score": 161339.24236934743,
+  "total_distance": 245.86286111138207,
+  "completed_tasks_ratio": 1.0,
+  "completed_tasks": 17,
+  "total_tasks": 17,
+  "vehicle_routes": {
+    "0": [
+      0,
+      7,
+      25,
+      0,
+      28,
+      0
+    ],
+    "1": [],
+    "2": [
+      0,
+      29,
+      23,
+      17,
+      3,
+      1,
+      0
+    ],
+    "3": [
+      0,
+      26,
+      12,
+      0,
+      1,
+      14,
+      20,
+      22,
+      9,
+      31,
+      0
+    ],
+    "4": [],
+    "5": [
+      0,
+      30,
+      4,
+      27,
+      0
+    ],
+    "6": [],
+    "7": [
+      0,
+      8,
+      0,
+      15,
+      0
+    ],
+    "8": [
+      0,
+      31,
+      20,
+      11,
+      32,
+      0
+    ],
+    "9": []
+  },
+  "task_assignments": {
+    "1": [
+      {
+        "vehicle": 3,
+        "trip": 27,
+        "weight": 49.503109917673854
+      }
+    ],
+    "2": [
+      {
+        "vehicle": 0,
+        "trip": 3,
+        "weight": 71.88927305444705
+      }
+    ],
+    "3": [
+      {
+        "vehicle": 5,
+        "trip": 43,
+        "weight": 58.972406452440865
+      }
+    ],
+    "4": [
+      {
+        "vehicle": 0,
+        "trip": 3,
+        "weight": 96.52139864825223
+      }
+    ],
+    "5": [
+      {
+        "vehicle": 3,
+        "trip": 28,
+        "weight": 98.0934944461121
+      }
+    ],
+    "6": [
+      {
+        "vehicle": 2,
+        "trip": 22,
+        "weight": 151.31423167929927
+      }
+    ],
+    "7": [
+      {
+        "vehicle": 8,
+        "trip": 64,
+        "weight": 102.94296103020824
+      }
+    ],
+    "8": [
+      {
+        "vehicle": 3,
+        "trip": 27,
+        "weight": 165.69610906441036
+      }
+    ],
+    "9": [
+      {
+        "vehicle": 8,
+        "trip": 64,
+        "weight": 153.81322476224753
+      }
+    ],
+    "10": [
+      {
+        "vehicle": 5,
+        "trip": 43,
+        "weight": 55.060483564243455
+      }
+    ],
+    "11": [
+      {
+        "vehicle": 3,
+        "trip": 28,
+        "weight": 87.90926551620187
+      }
+    ],
+    "12": [
+      {
+        "vehicle": 0,
+        "trip": 3,
+        "weight": 33.774758949917384
+      }
+    ],
+    "13": [
+      {
+        "vehicle": 2,
+        "trip": 22,
+        "weight": 87.35857302266949
+      }
+    ],
+    "14": [
+      {
+        "vehicle": 3,
+        "trip": 27,
+        "weight": 38.474868019782775
+      }
+    ],
+    "15": [
+      {
+        "vehicle": 7,
+        "trip": 61,
+        "weight": 61.01366522710035
+      }
+    ],
+    "16": [
+      {
+        "vehicle": 0,
+        "trip": 7,
+        "weight": 167.30270244299444
+      }
+    ],
+    "17": [
+      {
+        "vehicle": 7,
+        "trip": 60,
+        "weight": 186.77682270704142
+      }
+    ]
+  },
+  "charging_events": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": []
+  },
+  "suite": "light",
+  "scale": "medium",
+  "seed": 42,
+  "map_path": "lastMap\\map_medium_fixed.json",
+  "duration": 720.0,
+  "num_vehicles": 10,
+  "max_battery": 8.0,
+  "max_capacity": 260.0,
+  "consumption_rate": 0.08,
+  "task_count": 17,
+  "method": "GUROBI",
+  "strategy": "GUROBI 静态最优",
+  "failed_tasks": 0,
+  "pending_tasks": 0,
+  "completion_rate": 100.0,
+  "runtime": 13.69672966003418,
+  "distance_cost": 491.72572222276415,
+  "charging_cost": 0.0,
+  "delay_penalty": 0.0,
+  "delay_cost": 0.0,
+  "failure_penalty": 0.0,
+  "total_cost": 491.72572222276415
+}

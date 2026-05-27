@@ -1,0 +1,23 @@
+# Core numerical and graph stack
+numpy>=1.21.0
+networkx>=2.8.0
+matplotlib>=3.5.0
+pillow>=9.0.0
+
+# UI and visualization
+PyQt5>=5.15.0
+PyQtWebEngine>=5.15.0
+pyecharts>=2.0.0
+
+# RL_Agent / MARL-PPO
+gymnasium>=0.29.0
+stable-baselines3>=2.0.0
+torch>=2.0.0
+tensorboard>=2.10.0
+
+# Gurobi static benchmark
+# Note: gurobipy also requires a valid local Gurobi license.
+gurobipy>=10.0.0
+
+# Training and reporting helpers
+tqdm>=4.64.0
